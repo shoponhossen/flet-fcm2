@@ -1,10 +1,6 @@
 [android]
 gradle_dependencies = '''
-    implementation 'com.google.firebase:firebase-core:21.1.1'
-    implementation 'com.google.firebase:firebase-messaging:24.0.1'
-    implementation 'com.google.android.gms:play-services-base:18.5.0'
+    implementation("com.google.firebase:firebase-core:21.1.1")
+    implementation("com.google.firebase:firebase-messaging:24.0.1")
+    implementation("com.google.android.gms:play-services-base:18.5.0")
 '''
-
-[android.compile_options]
-sourceCompatibility = "17"
-targetCompatibility = "17"
