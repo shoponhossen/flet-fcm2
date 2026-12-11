@@ -26,9 +26,6 @@ packages = ["src/flet_fcm2"]
 [tool.hatch.build.targets.wheel.force-include]
 "src/flutter/flet_fcm2" = "flet_fcm2/flutter/flet_fcm2"
 
-[tool.setuptools.package-data]
-"flet_fcm2" = ["flutter/flet_fcm2/**/*"]
-
 [tool.flet.android.permission]
 "android.permission.POST_NOTIFICATIONS" = true
 "android.permission.INTERNET" = true
