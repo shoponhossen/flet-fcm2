@@ -1,0 +1,25 @@
+[project]
+name = "flet-fcm2-example"
+version = "0.1.0"
+description = "Example app for flet-fcm2"
+requires-python = ">=3.11"
+
+dependencies = [
+    "flet>=1.0.0",
+    "flet-fcm2 @ file:///C:/Users/shopon/Desktop/flet-fcm2",
+]
+
+[tool.flet]
+org_name = "shopon"
+project_name = "fcm2-demo"
+
+[tool.flet.android]
+compile_sdk = 34
+target_sdk = 34
+min_sdk = 21
+
+[tool.flet.android.permission]
+"android.permission.POST_NOTIFICATIONS" = true
+"android.permission.INTERNET" = true
+"android.permission.ACCESS_NETWORK_STATE" = true
+"android.permission.RECEIVE_BOOT_COMPLETED" = true
